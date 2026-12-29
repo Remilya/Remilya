@@ -184,8 +184,7 @@ build indie games and interactive worlds in Godot 4 &amp; Three.js, and localize
 ## ✦ GitHub Stats ✦
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Remilya&amp;show_icons=true&amp;bg_color=080312&amp;title_color=c4b5fd&amp;icon_color=a855f7&amp;text_color=ede9fe&amp;border_color=7c3aed&amp;hide_border=false&amp;border_radius=12" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Remilya&amp;layout=compact&amp;bg_color=080312&amp;title_color=c4b5fd&amp;text_color=ede9fe&amp;border_color=7c3aed&amp;hide_border=false&amp;border_radius=12&amp;langs_count=8" alt="Top Languages" height="180" />
+  <img src="https://streak-stats.demolab.com/?user=Remilya&amp;theme=dark&amp;background=080312&amp;border=7c3aed&amp;stroke=2e1065&amp;ring=be123c&amp;fire=c4b5fd&amp;currStreakNum=ede9fe&amp;sideNums=ede9fe&amp;currStreakLabel=c4b5fd&amp;sideLabels=c4b5fd&amp;dates=a78bfa&amp;border_radius=12" alt="GitHub Streak" height="190" />
 </p>
 
 <p align="center">
